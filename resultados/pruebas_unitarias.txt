@@ -1,0 +1,11 @@
+test_datos (test_modelo.PruebasModelo.test_datos) ... ok
+test_particion (test_modelo.PruebasModelo.test_particion) ... ok
+test_prediccion_valida (test_modelo.PruebasModelo.test_prediccion_valida) ... ok
+test_rechazo_entrada (test_modelo.PruebasModelo.test_rechazo_entrada) ... ok
+test_reproducibilidad (test_modelo.PruebasModelo.test_reproducibilidad) ... ok
+test_sin_fuga (test_modelo.PruebasModelo.test_sin_fuga) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK

@@ -1,0 +1,17 @@
+RUTASMART BOGOTA ML | DATOS SINTETICOS
+Viajes: 600 | Entrenamiento: 480 | Prueba: 120
+Exactitud del arbol: 77.50% | Base mayoritaria: 69.17%
+Matriz de confusion (filas reales, columnas predichas):
+ [[77  6]
+ [21 16]]
+              precision    recall  f1-score   support
+
+      Normal       0.79      0.93      0.85        83
+     Retraso       0.73      0.43      0.54        37
+
+    accuracy                           0.78       120
+   macro avg       0.76      0.68      0.70       120
+weighted avg       0.77      0.78      0.76       120
+
+Horario valle: Normal (100.0%, frecuencia de hoja)
+Hora pico con lluvia: Retraso (87.5%, frecuencia de hoja)

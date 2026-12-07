@@ -1,0 +1,84 @@
+{
+  "total": 600,
+  "entrenamiento": 480,
+  "prueba": 120,
+  "distribucion": {
+    "0": 416,
+    "1": 184
+  },
+  "exactitud": 0.775,
+  "exactitud_base": 0.6916666666666667,
+  "exactitud_entrenamiento": 0.8416666666666667,
+  "matriz": [
+    [
+      77,
+      6
+    ],
+    [
+      21,
+      16
+    ]
+  ],
+  "reporte": {
+    "Normal": {
+      "precision": 0.7857142857142857,
+      "recall": 0.927710843373494,
+      "f1-score": 0.850828729281768,
+      "support": 83.0
+    },
+    "Retraso": {
+      "precision": 0.7272727272727273,
+      "recall": 0.43243243243243246,
+      "f1-score": 0.5423728813559322,
+      "support": 37.0
+    },
+    "accuracy": 0.775,
+    "macro avg": {
+      "precision": 0.7564935064935066,
+      "recall": 0.6800716379029632,
+      "f1-score": 0.6966008053188502,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 0.7676948051948052,
+      "recall": 0.775,
+      "f1-score": 0.7557215095046353,
+      "support": 120.0
+    }
+  },
+  "profundidad": 5,
+  "hojas": 22,
+  "importancias": {
+    "hora": 0.11335973528068073,
+    "tiempo_programado_min": 0.04206018054025064,
+    "transbordos": 0.02362154325627419,
+    "ocupacion_pct": 0.7808312747889347,
+    "lluvia": 0.04012726613385978
+  },
+  "casos": [
+    {
+      "caso": "Horario valle",
+      "entradas": [
+        12,
+        59,
+        0,
+        30,
+        0
+      ],
+      "prediccion": "Normal",
+      "probabilidad": 1.0
+    },
+    {
+      "caso": "Hora pico con lluvia",
+      "entradas": [
+        18,
+        105,
+        1,
+        95,
+        1
+      ],
+      "prediccion": "Retraso",
+      "probabilidad": 0.875
+    }
+  ]
+}

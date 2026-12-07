@@ -1,0 +1,64 @@
+|--- ocupacion_pct <= 68.50
+|   |--- ocupacion_pct <= 57.50
+|   |   |--- lluvia <= 0.50
+|   |   |   |--- hora <= 8.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- hora >  8.50
+|   |   |   |   |--- class: 0
+|   |   |--- lluvia >  0.50
+|   |   |   |--- ocupacion_pct <= 50.50
+|   |   |   |   |--- ocupacion_pct <= 40.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ocupacion_pct >  40.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- ocupacion_pct >  50.50
+|   |   |   |   |--- ocupacion_pct <= 53.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ocupacion_pct >  53.50
+|   |   |   |   |   |--- class: 0
+|   |--- ocupacion_pct >  57.50
+|   |   |--- transbordos <= 0.50
+|   |   |   |--- hora <= 15.50
+|   |   |   |   |--- hora <= 9.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- hora >  9.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- hora >  15.50
+|   |   |   |   |--- hora <= 19.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- hora >  19.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- transbordos >  0.50
+|   |   |   |--- ocupacion_pct <= 60.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- ocupacion_pct >  60.50
+|   |   |   |   |--- class: 0
+|--- ocupacion_pct >  68.50
+|   |--- ocupacion_pct <= 77.50
+|   |   |--- tiempo_programado_min <= 82.00
+|   |   |   |--- hora <= 9.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- hora >  9.50
+|   |   |   |   |--- hora <= 15.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- hora >  15.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- tiempo_programado_min >  82.00
+|   |   |   |--- class: 1
+|   |--- ocupacion_pct >  77.50
+|   |   |--- lluvia <= 0.50
+|   |   |   |--- hora <= 15.50
+|   |   |   |   |--- hora <= 7.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- hora >  7.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- hora >  15.50
+|   |   |   |   |--- tiempo_programado_min <= 52.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tiempo_programado_min >  52.50
+|   |   |   |   |   |--- class: 1
+|   |   |--- lluvia >  0.50
+|   |   |   |--- hora <= 11.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- hora >  11.50
+|   |   |   |   |--- class: 1
