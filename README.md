@@ -69,3 +69,38 @@ Ejercicio académico, no herramienta de predicción operacional. Los resultados 
 Corporación Universitaria Iberoamericana · Ingeniería en Ciencia de Datos · 2026.
 
 Material inicial preparado con asistencia de IA; los integrantes deben revisar, ejecutar, adaptar y documentar sus aportes efectivos según las reglas del curso.
+
+
+## Predicciones personalizadas
+
+El sistema permite ingresar manualmente las condiciones
+de un viaje para determinar si existe un posible retraso.
+
+Para utilizar esta funcionalidad, ejecutar:
+
+```bash
+py -3.13 prediccion.py
+```
+
+El usuario debe ingresar la hora del viaje, el tiempo
+programado, la cantidad de transbordos, el porcentaje
+de ocupacion y la presencia de lluvia.
+
+## Pruebas automatizadas adicionales
+
+Se incorporaron cuatro pruebas para verificar la
+validacion de los datos ingresados por el usuario.
+
+Para ejecutar las diez pruebas del proyecto:
+
+```bash
+py -3.13 -m unittest test_modelo test_prediccion -v
+```
+
+Resultados obtenidos:
+
+- 10 pruebas ejecutadas.
+- 10 pruebas exitosas.
+- 0 errores.
+- 0 fallos.
+
